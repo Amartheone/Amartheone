@@ -1,7 +1,6 @@
 ![Masterhead](https://user-images.githubusercontent.com/90236635/232446433-d5540fa2-fe28-4bb8-b929-cdb51fe61336.gif)
 <h1 align="center">Hi 👋, I'm D.Amarnath Patro</h1>
 <h3 align="center">A passionate Mern Stack developer from India</h3>
-<img align=“right” alt=“mern stack coder” width = “400” src=“https://assets.codepen.io/10619390/internal/avatars/users/default.png?fit=crop&format=auto&height=512&version=1689445918&width=512”>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=amartheone&label=Profile%20views&color=0e75b6&style=flat" alt="amartheone" /> </p>
 

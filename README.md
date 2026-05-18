@@ -21,27 +21,51 @@
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://twitter.com/amar_the_one" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="amar_the_one" height="30" width="40" /></a>
+&nbsp;&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/amarnathpatro/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="d.amarnath patro" height="30" width="40" /></a>
+&nbsp;&nbsp;&nbsp;
 <a href="https://tryhackme.com/p/amartheone" target="blank"><img align="center" src="https://tryhackme-badges.s3.amazonaws.com/amartheone.png" alt="TryHackMe Badge" height="30" /></a>
 </p>
 
 <h3 align="left">Languages, Cloud & Security Concepts:</h3>
 <p align="left"> 
 <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
+&nbsp;&nbsp;&nbsp;
 <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://learn.microsoft.com/en-us/powershell/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/powershell/powershell-original.svg" alt="powershell" width="40" height="40"/> </a>
+&nbsp;&nbsp;&nbsp;
 <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a>
+&nbsp;&nbsp;&nbsp;
 <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a>
+&nbsp;&nbsp;&nbsp;
 <a href="https://azure.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="azure" width="40" height="40"/> </a>
+&nbsp;&nbsp;&nbsp;
 <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
-<a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a>
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
+<br><br>
+
+<a href="https://www.kali.org/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white" alt="kali" height="40"/> </a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://www.metasploit.com/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/Metasploit-000000?style=for-the-badge&logo=metasploit&logoColor=white" alt="metasploit" height="40"/> </a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://portswigger.net/burp" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/burpsuite/FF6633" alt="burpsuite" width="40" height="40"/> </a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://nmap.org/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/Nmap-000000?style=for-the-badge" alt="nmap" height="40"/> </a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://sqlmap.org/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/SQLMap-333333?style=for-the-badge" alt="sqlmap" height="40"/> </a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/OJ/gobuster" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/Gobuster-FFB518?style=for-the-badge&logo=go" alt="gobuster" height="40"/> </a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://hashcat.net/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/Hashcat-333333?style=for-the-badge" alt="hashcat" height="40"/> </a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://www.openwall.com/john/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/John_The_Ripper-000000?style=for-the-badge" alt="john the ripper" height="40"/> </a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://exiftool.org/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/ExifTool-005C8A?style=for-the-badge" alt="exiftool" height="40"/> </a>
+<br><br>
 </p>
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=amartheone&show_icons=true&locale=en&layout=compact" alt="amartheone" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=amartheone&show_icons=true&locale=en" alt="amartheone" /></p>
+<!-- <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=amartheone&show_icons=true&locale=en" alt="amartheone" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=amartheone&" alt="amartheone" /></p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=amartheone&" alt="amartheone" /></p> -->
